@@ -130,27 +130,27 @@ mastodon = "https://nerdculture.de/@epizyklen"
 
 ## SC 2023
 
-[[member]]
-name = "Heidi Seibold"
-institution = "Open Science Freelancer"
-image = "steering/steering/seibold.jpg"
-url = "https://heidiseibold.ck.page/"
-twitter = "HeidiBaya"
+# [[member]]
+# name = "Heidi Seibold"
+# institution = "Open Science Freelancer"
+# image = "steering/steering/seibold.jpg"
+# url = "https://heidiseibold.ck.page/"
+# twitter = "HeidiBaya"
 
-[[member]]
-name = "Daniel Mietchen"
-institution = "FIZ Karlsruhe — Leibniz Institute for Information Infrastructure"
-image = "steering/steering/mietchen.jpg"
-url = "https://orcid.org/0000-0001-9488-1870"
-mastodon = "https://mastodon.social/@EvoMRI"
+# [[member]]
+# name = "Daniel Mietchen"
+# institution = "FIZ Karlsruhe — Leibniz Institute for Information Infrastructure"
+# image = "steering/steering/mietchen.jpg"
+# url = "https://orcid.org/0000-0001-9488-1870"
+# mastodon = "https://mastodon.social/@EvoMRI"
 
-[[member]]
-name = "David Philip Morgan"
-institution = "Universität Mannheim"
-image = "steering/steering/morgan.png"
-url = "https://www.uni-mannheim.de/open-science/open-science-office/"
-twitter = "David_Pmorgan"
-mastodon = "https://mastodon.world/@DPMorgan"
+# [[member]]
+# name = "David Philip Morgan"
+# institution = "Universität Mannheim"
+# image = "steering/steering/morgan.png"
+# url = "https://www.uni-mannheim.de/open-science/open-science-office/"
+# twitter = "David_Pmorgan"
+# mastodon = "https://mastodon.world/@DPMorgan"
 
 ## SC 2024
 
@@ -186,12 +186,12 @@ url = "https://www.repro4everyone.org/people"
 # url = "https://os.helmholtz.de/"
 # mastodon = "https://troet.cafe/@marcelmson"
 
-[[member]]
-name = "Lydia Riedl"
-institution = "Network of Open Science Initiatives (NOSI)"
-image = "steering/steering/riedl.png"
-url = "https://www.uni-marburg.de/de/ub/personen/riedl-lydia-dr"
-mastodon = "https://fediscience.org/@lydiariedl"
+# [[member]]
+# name = "Lydia Riedl"
+# institution = "Network of Open Science Initiatives (NOSI)"
+# #image = "steering/steering/riedl.png"
+# url = "https://www.uni-marburg.de/de/ub/personen/riedl-lydia-dr"
+# mastodon = "https://fediscience.org/@lydiariedl"
 
 # [[member]]
 # name = "Ina Fassbender"
